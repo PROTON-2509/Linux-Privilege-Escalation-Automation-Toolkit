@@ -1,4 +1,4 @@
-# Linux Privilege Escalation Toolkit
+# Linux Privilege Escalation Automation Toolkit
 
 A modular Linux privilege escalation enumeration toolkit developed in Python to assist security researchers and penetration testers in identifying potential privilege escalation vectors on Linux systems.
 This toolkit automates common checks such as SUID binaries, sudo permissions, cron jobs, writable files, and kernel information to help identify misconfigurations that may allow a user to gain elevated privileges.
